@@ -1,4 +1,4 @@
-# ⚡ CodeCraft AI
+#  CodeCraft AI
 
 **CodeCraft AI** is a full-stack web application that turns plain-English
 prompts into clean, executable code using the OpenAI API. Type what you want
@@ -7,21 +7,21 @@ ready-to-use code in a sleek, dark-themed code editor.
 
 ---
 
-## ✨ Features
+##  Features
 
-- 🎨 Modern, responsive, dark-themed UI with gradient accents
-- 📝 Large prompt input box for describing what you want to build
-- 🤖 AI-powered code generation via the OpenAI API
-- 🖥️ Syntax-style output panel that displays only clean, executable code
-- ⏳ Loading spinner while the AI is generating a response
-- 📋 One-click **Copy Code** button
-- 🗑️ **Clear** button to reset the workspace
-- 🛡️ Robust backend error handling with clear JSON error messages
-- 📱 Fully responsive — works great on desktop, tablet, and mobile
+-  Modern, responsive, dark-themed UI with gradient accents
+-  Large prompt input box for describing what you want to build
+-  AI-powered code generation via the OpenAI API
+-  Syntax-style output panel that displays only clean, executable code
+-  Loading spinner while the AI is generating a response
+-  One-click **Copy Code** button
+-  **Clear** button to reset the workspace
+-  Robust backend error handling with clear JSON error messages
+-  Fully responsive — works great on desktop, tablet, and mobile
 
 ---
 
-## 🧱 Tech Stack
+##  Tech Stack
 
 | Layer      | Technology                     |
 |------------|---------------------------------|
@@ -32,7 +32,7 @@ ready-to-use code in a sleek, dark-themed code editor.
 
 ---
 
-## 📁 Folder Structure
+##  Folder Structure
 
 ```
 CodeCraft-AI/
@@ -54,7 +54,7 @@ CodeCraft-AI/
 
 ---
 
-## 🚀 Installation
+##  Installation
 
 ### 1. Clone or download the project
 
@@ -83,7 +83,7 @@ pip install -r requirements.txt
 
 ---
 
-## 🔑 API Key Configuration
+##  API Key Configuration
 
 CodeCraft AI uses environment variables to keep your API key secure.
 
@@ -102,14 +102,14 @@ CodeCraft AI uses environment variables to keep your API key secure.
    FLASK_PORT=5000
    ```
 
-   > 🔒 **Never commit your real `.env` file to version control.**
+   >  **Never commit your real `.env` file to version control.**
    > Only `.env.example` (with placeholder values) should be committed.
 
 You can get an API key from the [OpenAI Platform](https://platform.openai.com/api-keys).
 
 ---
 
-## ▶️ Running the Project
+##  Running the Project
 
 Start the Flask development server:
 
@@ -131,7 +131,7 @@ Open that URL in your browser, type a prompt like:
 
 ---
 
-## 🔌 API Reference
+##  API Reference
 
 ### `POST /generate`
 
@@ -165,7 +165,7 @@ Generates code from a natural-language prompt.
 
 ---
 
-## 🧩 Code Quality
+##  Code Quality
 
 - Modular functions with single responsibilities
 - Descriptive naming conventions throughout
