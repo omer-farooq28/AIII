@@ -1,14 +1,3 @@
-/**
- * CodeCraft AI - Frontend Logic
- * ==============================
- * Handles:
- *  - Sending the user's prompt to the Flask backend (/generate)
- *  - Displaying the generated code
- *  - Loading spinner while waiting for a response
- *  - Copy-to-clipboard button
- *  - Clear button
- */
-
 // ---- DOM element references ----
 const promptInput = document.getElementById("promptInput");
 const generateBtn = document.getElementById("generateBtn");
