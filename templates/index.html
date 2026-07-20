@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CodeCraft AI - AI Code Generator</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+    <!-- Google Font for a modern look -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- ============ HEADER ============ -->
+    <header class="app-header">
+        <div class="logo">
+            <span class="logo-icon">⚡</span>
+            <span class="logo-text">CodeCraft <span class="highlight">AI</span></span>
+        </div>
+        <p class="tagline">Turn your ideas into working code — instantly.</p>
+    </header>
+
+    <!-- ============ MAIN CONTAINER ============ -->
+    <main class="container">
+
+        <!-- ---- Prompt Card ---- -->
+        <section class="card prompt-card">
+            <label for="promptInput" class="card-label">Describe what you want to build</label>
+            <textarea
+                id="promptInput"
+                class="prompt-box"
+                placeholder='e.g. "Create a Python calculator" or "Build a React todo list component"'
+                rows="6"
+            ></textarea>
+
+            <div class="button-row">
+                <button id="generateBtn" class="btn btn-primary">
+                    <span id="btnText">✨ Generate Code</span>
+                    <span id="btnSpinner" class="spinner hidden"></span>
+                </button>
+                <button id="clearBtn" class="btn btn-secondary">🗑 Clear</button>
+            </div>
+
+            <p id="errorMessage" class="error-message hidden"></p>
+        </section>
+
+        <!-- ---- Output Card ---- -->
+        <section class="card output-card">
+            <div class="output-header">
+                <span class="card-label">Generated Code</span>
+                <button id="copyBtn" class="btn btn-copy">📋 Copy Code</button>
+            </div>
+
+            <div class="code-editor-wrapper">
+                <pre id="codeOutput" class="code-editor"><code id="codeContent">// Your generated code will appear here...</code></pre>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="app-footer">
+        <p>Built with ❤️ using Flask &amp; OpenAI — CodeCraft AI © 2026</p>
+    </footer>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
